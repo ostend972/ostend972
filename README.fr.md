@@ -21,6 +21,10 @@ Votre équipe saisit chaque information une fois. L'IA prépare le travail. **Un
   <a href="https://aelkidev.com"><img src="images/fr/onlygold.webp" alt="Only Gold: Un seul fichier client, des campagnes prêtes d’avance, des colis suivis." width="99%"></a>
 </p>
 
+## Open source
+
+<p align="center"><a href="https://github.com/ostend972/ux-laws-skills"><img src="images/fr/uxlaws.webp" alt="UX Laws Skills: Ton site, testé contre 13 lois UX. Puis corrigé." width="100%"></a></p>
+
 ## D'où je viens
 
 J'ai passé plus de dix ans sur le terrain avant de fonder AELKI. Je sais ce que coûte l'administratif quand on est seul.
