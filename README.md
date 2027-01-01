@@ -21,15 +21,6 @@ Your team enters each piece of information once. AI prepares the work. **A perso
   <a href="https://aelkidev.com/en"><img src="images/en/onlygold.webp" alt="Only Gold: One customer file, campaigns prepared in advance, parcels tracked." width="99%"></a>
 </p>
 
-## Open source
-
-Tools for people who want proof, not opinions.
-
-<p align="center">
-  <a href="https://github.com/ostend972/mythos-security-harness"><img src="images/en/mythos.webp" alt="Mythos: Agents hunt for vulnerabilities and prove each one with a PoC." width="49%"></a>
-  <a href="https://github.com/ostend972/rigorlens"><img src="images/en/rigorlens.webp" alt="RigorLens: Deep code audits with cited evidence. Zero edits." width="49%"></a>
-</p>
-
 ## How I got here
 
 I spent more than ten years in the field before I founded AELKI. I know what admin costs when you are on your own.

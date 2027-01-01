@@ -21,15 +21,6 @@ Votre équipe saisit chaque information une fois. L'IA prépare le travail. **Un
   <a href="https://aelkidev.com"><img src="images/fr/onlygold.webp" alt="Only Gold: Un seul fichier client, des campagnes prêtes d’avance, des colis suivis." width="99%"></a>
 </p>
 
-## Open source
-
-Des outils pour ceux qui veulent des preuves, pas des avis.
-
-<p align="center">
-  <a href="https://github.com/ostend972/mythos-security-harness"><img src="images/fr/mythos.webp" alt="Mythos: Des agents cherchent les failles et prouvent chacune avec un PoC." width="49%"></a>
-  <a href="https://github.com/ostend972/rigorlens"><img src="images/fr/rigorlens.webp" alt="RigorLens: Audits de code en profondeur, preuves citées. Aucune modification." width="49%"></a>
-</p>
-
 ## D'où je viens
 
 J'ai passé plus de dix ans sur le terrain avant de fonder AELKI. Je sais ce que coûte l'administratif quand on est seul.
